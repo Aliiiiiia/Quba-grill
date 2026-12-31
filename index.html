@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1c1a1a">
+  <meta name="description" content="Quba Grill — charcoal-fired halal shawarma near Quba, Madinah. Explore our menu and order in English, Arabic or Russian.">
+  <title>Quba Grill — Charcoal Shawarma</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/hero-shawarma.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="src/styles.css?v=5">
+  <script type="module" src="src/main.js?v=5"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-en="Skip to content" data-ar="انتقل إلى المحتوى" data-ru="Перейти к содержимому">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" data-en-aria="Quba Grill, back to top" data-ar-aria="قباء غريل، العودة إلى الأعلى" data-ru-aria="Quba Grill, наверх" aria-label="Quba Grill, back to top">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 24.7 12.1 36 8l-4.6 10.7L38 24l-11.3 1.1L29 36l-9-7-9 7 2.3-10.9L2 24l6.6-5.3L4 8l11.3 4.1L20 2Z" fill="currentColor"/><circle cx="20" cy="21" r="5" fill="var(--p-charcoal)"/></svg>
+      <span class="brand-copy"><strong>QUBA</strong><small data-en="GRILL" data-ar="غريل" data-ru="ГРИЛЬ">GRILL</small></span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#menu" data-en="Menu" data-ar="القائمة" data-ru="Меню">Menu</a>
+      <a href="#why" data-en="Why us" data-ar="لماذا نحن" data-ru="Почему мы">Why us</a>
+      <a href="#visit" data-en="Visit" data-ar="زورونا" data-ru="Контакты">Visit</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="language-switch" role="group" aria-label="Language">
+        <button type="button" id="lang-en" aria-pressed="true">EN</button>
+        <button type="button" id="lang-ar" aria-pressed="false" lang="ar">عربي</button>
+        <button type="button" id="lang-ru" aria-pressed="false" lang="ru">RU</button>
+      </div>
+      <button class="cart-trigger" id="cart-open" type="button" data-en-aria="Open your order" data-ar-aria="افتح طلبك" data-ru-aria="Открыть заказ" aria-label="Open your order">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Zm4 0V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="cart-label" data-en="Order" data-ar="الطلب" data-ru="Заказ">Order</span>
+        <span class="cart-count" id="cart-count" hidden>0</span>
+      </button>
+      <button class="nav-trigger" id="nav-open" type="button" data-en-aria="Open navigation" data-ar-aria="افتح القائمة" data-ru-aria="Открыть навигацию" aria-label="Open navigation">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <dialog class="nav-dialog" id="nav-dialog" aria-labelledby="nav-title">
+    <div class="nav-dialog-inner">
+      <div class="nav-dialog-top">
+        <p class="mono" id="nav-title">QUBA GRILL / قباء غريل</p>
+        <button class="icon-button light" id="nav-close" type="button" data-en-aria="Close navigation" data-ar-aria="أغلق القائمة" data-ru-aria="Закрыть навигацию" aria-label="Close navigation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#menu"><span data-en="Menu" data-ar="القائمة" data-ru="Меню">Menu</span><span class="mono">01</span></a>
+        <a href="#why"><span data-en="Why us" data-ar="لماذا نحن" data-ru="Почему мы">Why us</span><span class="mono">02</span></a>
+        <a href="#visit"><span data-en="Visit us" data-ar="زورونا" data-ru="Как нас найти">Visit us</span><span class="mono">03</span></a>
+      </nav>
+      <div class="nav-dialog-bottom">
+        <p data-en="Charcoal-fired shawarma near Quba, Madinah." data-ar="شاورما على الفحم بالقرب من قباء في المدينة المنورة." data-ru="Шаурма на углях рядом с Кубой в Медине.">Charcoal-fired shawarma near Quba, Madinah.</p>
+        <a class="text-link light js-whatsapp" href="https://wa.me/966555010203" target="_blank" rel="noopener"><span data-en="Order on WhatsApp" data-ar="اطلب عبر واتساب" data-ru="Заказать через WhatsApp">Order on WhatsApp</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="hero-topline entrance entrance-1">
+          <span class="eyebrow" data-en="CHARCOAL SHAWARMA · MADINAH" data-ar="شاورما على الفحم · المدينة المنورة" data-ru="ШАУРМА НА УГЛЯХ · МЕДИНА">CHARCOAL SHAWARMA · MADINAH</span>
+          <span class="hero-arabic" lang="ar">قباء غريل</span>
+        </div>
+        <h1 class="hero-title entrance entrance-2" id="hero-title">
+          <span data-en="QUBA" data-ar="قباء" data-ru="QUBA">QUBA</span>
+          <span class="hero-title-sub" data-en="GRILL" data-ar="غريل" data-ru="ГРИЛЬ">GRILL</span>
+        </h1>
+        <p class="hero-slogan entrance entrance-3" data-en="Fire-kissed shawarma, served with Madinah hospitality." data-ar="شاورما بلمسة النار، تُقدَّم بكرم المدينة." data-ru="Шаурма с огня — с гостеприимством Медины.">Fire-kissed shawarma, served with Madinah hospitality.</p>
+        <div class="hero-actions entrance entrance-4">
+          <a class="button button-primary flip-button" href="#menu">
+            <span class="flip-window"><span class="flip-track"><span data-en="Explore the menu" data-ar="استكشف القائمة" data-ru="Смотреть меню">Explore the menu</span><span data-en="Explore the menu" data-ar="استكشف القائمة" data-ru="Смотреть меню" aria-hidden="true">Explore the menu</span></span></span>
+            <svg class="direction-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="text-link light js-whatsapp" href="https://wa.me/966555010203" target="_blank" rel="noopener"><span data-en="Order on WhatsApp" data-ar="اطلب عبر واتساب" data-ru="Заказать через WhatsApp">Order on WhatsApp</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <ul class="hero-facts entrance entrance-4">
+          <li><strong data-en="100% halal" data-ar="حلال 100%" data-ru="100% халяль">100% halal</strong><span data-en="Certified kitchen" data-ar="مطبخ معتمد" data-ru="Сертифицированная кухня">Certified kitchen</span></li>
+          <li><strong data-en="Live charcoal" data-ar="فحم طبيعي" data-ru="Живые угли">Live charcoal</strong><span data-en="Grilled to order" data-ar="يُشوى عند الطلب" data-ru="Готовим при вас">Grilled to order</span></li>
+          <li><strong data-en="12 min" data-ar="12 دقيقة" data-ru="12 минут">12 min</strong><span data-en="Average pickup" data-ar="متوسط الاستلام" data-ru="Среднее время ожидания">Average pickup</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/hero-shawarma.webp" alt="Freshly grilled chicken shawarma wrap with herbs" width="415" height="740" fetchpriority="high" id="hero-image">
+        <div class="hero-image-shade"></div>
+        <p class="hero-vertical mono" data-en="MADINAH · SAUDI ARABIA" data-ar="المدينة المنورة · المملكة العربية السعودية" data-ru="МЕДИНА · САУДОВСКАЯ АРАВИЯ">MADINAH · SAUDI ARABIA</p>
+        <div class="hero-stamp" aria-label="100 percent halal">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 24.7 12.1 36 8l-4.6 10.7L38 24l-11.3 1.1L29 36l-9-7-9 7 2.3-10.9L2 24l6.6-5.3L4 8l11.3 4.1L20 2Z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          <strong data-en="100% HALAL" data-ar="حلال 100%" data-ru="100% ХАЛЯЛЬ">100% HALAL</strong>
+        </div>
+        <a class="scroll-cue" href="#menu"><span data-en="Scroll to taste" data-ar="مرّر لتتذوق" data-ru="Листайте к меню">Scroll to taste</span><span class="scroll-line" aria-hidden="true"></span></a>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Our promise">
+      <div class="ticker-inner section-shell">
+        <span data-en="FRESH EVERY MORNING" data-ar="طازج كل صباح" data-ru="СВЕЖЕЕ КАЖДОЕ УТРО">FRESH EVERY MORNING</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4L12 2Z" fill="currentColor"/></svg>
+        <span data-en="WRAPPED TO ORDER" data-ar="يُحضَّر عند الطلب" data-ru="ГОТОВИМ ПОСЛЕ ЗАКАЗА">WRAPPED TO ORDER</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4L12 2Z" fill="currentColor"/></svg>
+        <span data-en="LATE INTO THE NIGHT" data-ar="حتى وقت متأخر" data-ru="ОТКРЫТЫ ДО ПОЗДНА">LATE INTO THE NIGHT</span>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="section-shell">
+        <div class="section-heading">
+          <div>
+            <p class="kicker" data-en="THE MENU / الأسعار بالريال" data-ar="القائمة / الأسعار بالريال" data-ru="МЕНЮ / ЦЕНЫ В SAR">THE MENU / الأسعار بالريال</p>
+            <h2 id="menu-title" data-en="Wrapped in fire." data-ar="نكهة ملفوفة بالنار." data-ru="Завёрнуто в огонь.">Wrapped in fire.</h2>
+          </div>
+          <p data-en="Slow-marinated meats, crisp falafel, warm saj bread and sauces made in-house. Nothing complicated — just done right." data-ar="لحوم متبلة بعناية، فلافل مقرمش، خبز صاج ساخن وصلصات نحضرها يومياً. ببساطة، كل شيء كما يجب." data-ru="Мясо в маринаде, хрустящий фалафель, тёплый хлеб садж и соусы собственного приготовления. Ничего лишнего — просто вкусно.">Slow-marinated meats, crisp falafel, warm saj bread and sauces made in-house. Nothing complicated — just done right.</p>
+        </div>
+        <div class="menu-toolbar">
+          <div class="menu-filters" id="menu-filters" role="group" aria-label="Menu categories">
+            <button type="button" data-filter="all" aria-pressed="true" data-en="All" data-ar="الكل" data-ru="Всё">All</button>
+            <button type="button" data-filter="shawarma" aria-pressed="false" data-en="Shawarma" data-ar="شاورما" data-ru="Шаурма">Shawarma</button>
+            <button type="button" data-filter="combos" aria-pressed="false" data-en="Combos" data-ar="الوجبات" data-ru="Комбо">Combos</button>
+            <button type="button" data-filter="sides" aria-pressed="false" data-en="Sides & drinks" data-ar="الإضافات والمشروبات" data-ru="Закуски и напитки">Sides & drinks</button>
+            <button type="button" data-filter="sauces" aria-pressed="false" data-en="Sauces" data-ar="الصلصات" data-ru="Соусы">Sauces</button>
+          </div>
+          <span class="menu-vat mono" data-en="PRICES INCLUDE VAT" data-ar="الأسعار تشمل الضريبة" data-ru="ЦЕНЫ ВКЛЮЧАЮТ НДС">PRICES INCLUDE VAT</span>
+        </div>
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+        <div class="menu-footer">
+          <p data-en="Add your favourites, then send the order straight to WhatsApp." data-ar="أضف أطباقك المفضلة، ثم أرسل طلبك مباشرة عبر واتساب." data-ru="Добавьте любимые блюда и отправьте заказ прямо в WhatsApp.">Add your favourites, then send the order straight to WhatsApp.</p>
+          <button class="text-link dark" id="review-order" type="button"><span data-en="Review your order" data-ar="راجع طلبك" data-ru="Посмотреть заказ">Review your order</span><span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="craft-section" id="why" aria-labelledby="why-title">
+      <div class="craft-photo">
+        <img src="assets/shawarma-plate.webp" alt="Hot shawarma filled with grilled meat and fresh vegetables" width="740" height="415" loading="lazy">
+        <p class="photo-caption mono"><span data-en="FIRE / SMOKE / SAJ" data-ar="نار / دخان / صاج" data-ru="ОГОНЬ / ДЫМ / САДЖ">FIRE / SMOKE / SAJ</span><span>01—03</span></p>
+      </div>
+      <div class="craft-content">
+        <p class="kicker light" data-en="WHY QUBA" data-ar="لماذا قباء" data-ru="ПОЧЕМУ QUBA">WHY QUBA</p>
+        <h2 id="why-title" data-en="From glowing coals to your hands." data-ar="من قباء الفحم إلى يديك." data-ru="С жарких углей — в ваши руки.">From glowing coals to your hands.</h2>
+        <div class="feature-list">
+          <article class="feature">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 3 10 4v7c0 7-4.2 12.1-10 15-5.8-2.9-10-8-10-15V7l10-4Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m10.5 15.5 3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><h3 data-en="Certified halal" data-ar="حلال معتمد" data-ru="Сертифицированный халяль">Certified halal</h3><p data-en="Trusted halal suppliers, careful preparation and certification available to view in store." data-ar="موردون موثوقون للحوم الحلال، وتحضير بعناية، وشهادة الحلال متاحة للاطلاع في المتجر." data-ru="Надёжные поставщики халяль, бережное приготовление и сертификат, который можно посмотреть в заведении.">Trusted halal suppliers, careful preparation and certification available to view in store.</p></div>
+            <span class="feature-index mono">01</span>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M17 3c1 6-5 7-5 12 0 2 1 3 3 4-1-4 4-5 4-9 4 3 6 7 6 11a9 9 0 1 1-18 0c0-7 6-10 10-18Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <div><h3 data-en="Fresh meat, real charcoal" data-ar="لحم طازج وفحم طبيعي" data-ru="Свежее мясо, настоящие угли">Fresh meat, real charcoal</h3><p data-en="Marinated daily and flame-grilled for crisp edges, tender bites and a gentle smoky finish." data-ar="متبل يومياً ومشوي على اللهب لقوام ذهبي وطري ونكهة مدخنة خفيفة." data-ru="Маринуем каждый день и готовим на открытом огне: румяные края, сочная мякоть и лёгкий дымный аромат.">Marinated daily and flame-grilled for crisp edges, tender bites and a gentle smoky finish.</p></div>
+            <span class="feature-index mono">02</span>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 10v7l5 3M12 3h8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><h3 data-en="Fast for every journey" data-ar="سريع لكل مسافر" data-ru="Быстро для каждого путника">Fast for every journey</h3><p data-en="Easy pickup and late hours for Madinah residents, families and pilgrims on the move." data-ar="استلام سهل وساعات عمل ممتدة لأهالي المدينة والعائلات والزوار أثناء تنقلهم." data-ru="Удобный самовывоз и поздние часы для жителей Медины, семей и паломников в дороге.">Easy pickup and late hours for Madinah residents, families and pilgrims on the move.</p></div>
+            <span class="feature-index mono">03</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-strip" aria-label="From our kitchen">
+      <figure class="gallery-item gallery-wide">
+        <img src="assets/charcoal-grill.webp" alt="Meat skewers cooking over glowing charcoal" width="740" height="415" loading="lazy">
+        <figcaption class="mono" data-en="THE CHARCOAL NEVER RUSHES" data-ar="الفحم لا يستعجل" data-ru="ОГОНЬ НЕ ТОРОПИТСЯ">THE CHARCOAL NEVER RUSHES</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="assets/falafel-plate.webp" alt="Crisp falafel served with hummus and fresh salad" width="740" height="413" loading="lazy">
+        <figcaption class="mono" data-en="FALAFEL, CRISP OUTSIDE" data-ar="فلافل مقرمشة من الخارج" data-ru="ФАЛАФЕЛЬ С ХРУСТЯЩЕЙ КОРОЧКОЙ">FALAFEL, CRISP OUTSIDE</figcaption>
+      </figure>
+      <blockquote class="gallery-quote">
+        <p data-en="“Fresh, fast, and full of fire.”" data-ar="«طازج، سريع، ومليء بنكهة النار.»" data-ru="«Свежо, быстро и с характером огня.»">“Fresh, fast, and full of fire.”</p>
+        <cite class="mono" data-en="OUR PROMISE, EVERY ORDER" data-ar="وعدنا في كل طلب" data-ru="НАШЕ ОБЕЩАНИЕ В КАЖДОМ ЗАКАЗЕ">OUR PROMISE, EVERY ORDER</cite>
+      </blockquote>
+    </section>
+
+    <section class="visit-section" id="visit" aria-labelledby="visit-title">
+      <div class="section-shell">
+        <div class="visit-heading">
+          <p class="kicker" data-en="FIND US IN MADINAH" data-ar="موقعنا في المدينة المنورة" data-ru="КАК НАС НАЙТИ В МЕДИНЕ">FIND US IN MADINAH</p>
+          <h2 id="visit-title" data-en="Your next stop near Quba." data-ar="محطتك القادمة بالقرب من قباء." data-ru="Ваша следующая остановка рядом с Кубой.">Your next stop near Quba.</h2>
+          <p data-en="Come for a quick wrap. Stay for the warm welcome." data-ar="مرّ لساندويتش سريع، وابقَ لحفاوة الاستقبال." data-ru="Забегите за шаурмой и останьтесь ради тёплого приёма.">Come for a quick wrap. Stay for the warm welcome.</p>
+        </div>
+        <div class="visit-grid">
+          <article class="visit-block">
+            <p class="visit-label mono" data-en="01 / ADDRESS" data-ar="01 / العنوان" data-ru="01 / АДРЕС">01 / ADDRESS</p>
+            <address data-en="Quba Walk, near Quba Mosque Madinah 42351, Saudi Arabia" data-ar="ممشى قباء، بالقرب من مسجد قباء المدينة المنورة 42351، المملكة العربية السعودية" data-ru="Променад Куба, рядом с мечетью Куба, Медина 42351, Саудовская Аравия">Quba Walk, near Quba Mosque<br>Madinah 42351, Saudi Arabia</address>
+            <a class="text-link dark" href="https://www.google.com/maps/search/?api=1&query=Quba+Walk+Madinah+Saudi+Arabia" target="_blank" rel="noopener"><span data-en="Open in Google Maps" data-ar="افتح في خرائط جوجل" data-ru="Открыть в Google Картах">Open in Google Maps</span><span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="visit-block">
+            <p class="visit-label mono" data-en="02 / OPENING HOURS" data-ar="02 / ساعات العمل" data-ru="02 / ЧАСЫ РАБОТЫ">02 / OPENING HOURS</p>
+            <dl class="hours-list">
+              <div><dt data-en="Saturday — Thursday" data-ar="السبت — الخميس" data-ru="Суббота — четверг">Saturday — Thursday</dt><dd dir="ltr">12:00 — 02:00</dd></div>
+              <div><dt data-en="Friday" data-ar="الجمعة" data-ru="Пятница">Friday</dt><dd dir="ltr">13:30 — 02:00</dd></div>
+              <div><dt data-en="Kitchen closes" data-ar="يغلق المطبخ" data-ru="Кухня закрывается">Kitchen closes</dt><dd dir="ltr">01:30</dd></div>
+            </dl>
+          </article>
+          <article class="visit-block order-block">
+            <p class="visit-label mono" data-en="03 / ORDER AHEAD" data-ar="03 / اطلب مسبقاً" data-ru="03 / ЗАКАЗ ЗАРАНЕЕ">03 / ORDER AHEAD</p>
+            <p data-en="Pickup or delivery, wherever you are in Madinah." data-ar="استلام أو توصيل، أينما كنت في المدينة المنورة." data-ru="Самовывоз или доставка в любую точку Медины.">Pickup or delivery, wherever you are in Madinah.</p>
+            <div class="order-links">
+              <a class="text-link dark js-whatsapp" href="https://wa.me/966555010203" target="_blank" rel="noopener"><span>WhatsApp</span><span aria-hidden="true">↗</span></a>
+              <a class="text-link dark" href="https://www.hungerstation.com/sa-en" target="_blank" rel="noopener"><span>HungerStation</span><span aria-hidden="true">↗</span></a>
+              <a class="text-link dark" href="https://www.jahez.net/" target="_blank" rel="noopener"><span>Jahez</span><span aria-hidden="true">↗</span></a>
+            </div>
+            <a class="phone-link" href="tel:+966555010203" dir="ltr">+966 55 501 0203</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" aria-labelledby="cta-title">
+      <div class="section-shell">
+        <p class="kicker light" data-en="FROM OUR GRILL TO YOUR GATHERING" data-ar="من مشواتنا إلى مجلسكم" data-ru="С НАШЕГО ГРИЛЯ — К ВАШЕМУ СТОЛУ">FROM OUR GRILL TO YOUR GATHERING</p>
+        <h2 id="cta-title"><span data-en="Hungry?" data-ar="جوعان؟" data-ru="Голодны?">Hungry?</span><span data-en="We’re on it." data-ar="طلبك علينا." data-ru="Мы уже готовим.">We’re on it.</span></h2>
+        <a class="button button-primary flip-button" href="#menu">
+          <span class="flip-window"><span class="flip-track"><span data-en="Build your order" data-ar="جهّز طلبك" data-ru="Собрать заказ">Build your order</span><span data-en="Build your order" data-ar="جهّز طلبك" data-ru="Собрать заказ" aria-hidden="true">Build your order</span></span></span>
+          <svg class="direction-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-grid">
+      <div class="footer-brand"><strong>QUBA</strong><span data-en="GRILL · قباء غريل" data-ar="قباء غريل" data-ru="ГРИЛЬ · قباء غريل">GRILL · قباء غريل</span></div>
+      <div class="footer-nav"><a href="#menu" data-en="Menu" data-ar="القائمة" data-ru="Меню">Menu</a><a href="#why" data-en="Why us" data-ar="لماذا نحن" data-ru="Почему мы">Why us</a><a href="#visit" data-en="Visit" data-ar="زورونا" data-ru="Контакты">Visit</a></div>
+      <p class="footer-meta mono"><span>© <span id="year">2026</span> QUBA GRILL</span><a href="https://www.magnific.com/" target="_blank" rel="noopener" data-en="PHOTOGRAPHY: MAGNIFIC" data-ar="الصور: ماغنيفيك" data-ru="ФОТО: MAGNIFIC">PHOTOGRAPHY: MAGNIFIC</a></p>
+    </div>
+  </footer>
+
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart-panel">
+      <header class="cart-header">
+        <div><p class="kicker" data-en="YOUR ORDER" data-ar="طلبك" data-ru="ВАШ ЗАКАЗ">YOUR ORDER</p><h2 id="cart-title" data-en="Good choices." data-ar="اختيارات شهية." data-ru="Отличный выбор.">Good choices.</h2></div>
+        <button class="icon-button" id="cart-close" type="button" data-en-aria="Close your order" data-ar-aria="أغلق طلبك" data-ru-aria="Закрыть заказ" aria-label="Close your order"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button>
+      </header>
+      <div class="cart-content" id="cart-content">
+        <div class="cart-empty" id="cart-empty">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 16h28l-2 27H12l-2-27Zm8 0v-4a6 6 0 0 1 12 0v4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3 data-en="Your wrap starts here." data-ar="ساندويتشك يبدأ من هنا." data-ru="Ваша шаурма начинается здесь.">Your wrap starts here.</h3>
+          <p data-en="Add something from the menu and it will appear here." data-ar="أضف شيئاً من القائمة وسيظهر هنا." data-ru="Добавьте блюдо из меню — оно появится здесь.">Add something from the menu and it will appear here.</p>
+          <button class="button button-dark" id="empty-menu" type="button" data-en="Browse the menu" data-ar="تصفح القائمة" data-ru="Перейти к меню">Browse the menu</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+      </div>
+      <footer class="cart-footer">
+        <div class="cart-total"><span data-en="Total" data-ar="الإجمالي" data-ru="Итого">Total</span><strong><span id="cart-total">0</span> <small data-en="SAR" data-ar="ر.س" data-ru="SAR">SAR</small></strong></div>
+        <a class="button button-primary checkout-button disabled" id="whatsapp-checkout" href="https://wa.me/966555010203" target="_blank" rel="noopener" aria-disabled="true"><span data-en="Send order via WhatsApp" data-ar="أرسل الطلب عبر واتساب" data-ru="Отправить заказ в WhatsApp">Send order via WhatsApp</span><span aria-hidden="true">↗</span></a>
+        <button class="clear-cart" id="clear-cart" type="button" data-en="Clear order" data-ar="مسح الطلب" data-ru="Очистить заказ">Clear order</button>
+        <p data-en="No online payment. Confirm pickup or delivery with our team on WhatsApp." data-ar="لا يوجد دفع إلكتروني. أكد الاستلام أو التوصيل مع فريقنا عبر واتساب." data-ru="Без онлайн-оплаты. Подтвердите самовывоз или доставку с нашей командой в WhatsApp.">No online payment. Confirm pickup or delivery with our team on WhatsApp.</p>
+      </footer>
+    </div>
+  </dialog>
+
+  <button class="floating-cart" id="floating-cart" type="button" hidden>
+    <span><span id="floating-count">0</span> <span data-en="items" data-ar="أصناف" data-ru="поз.">items</span></span>
+    <strong><span id="floating-total">0</span> <span data-en="SAR" data-ar="ر.س" data-ru="SAR">SAR</span></strong>
+    <span class="floating-action" data-en="View order" data-ar="عرض الطلب" data-ru="Открыть заказ">View order</span>
+  </button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
